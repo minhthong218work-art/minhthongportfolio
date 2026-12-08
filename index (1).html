@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dương Minh Thông – Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:'Inter',system-ui,sans-serif;background:#F7F7F5;color:#121212}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:2px solid #C2410C;outline-offset:3px}
+h1,h2,.sg{font-family:'Space Grotesk',sans-serif;font-weight:600}
+.wrap{max-width:1120px;margin:0 auto;padding-left:clamp(20px,5vw,48px);padding-right:clamp(20px,5vw,48px)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:24px;padding-bottom:24px}
+.right{display:flex;align-items:center;gap:32px}
+nav{display:flex;gap:28px}
+nav a{font-size:14px;color:#5B5B57}
+@media (max-width:640px){nav{display:none}}
+.lang{display:flex;border:1px solid #D4D3CD;border-radius:999px;padding:3px}
+.lang button{border:0;border-radius:999px;padding:8px 16px;min-height:36px;font:500 13px Inter,sans-serif;cursor:pointer;background:transparent;color:#3A3A37}
+.lang button.on{background:#121212;color:#F7F7F5}
+.role{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:500;color:#3A3A37}
+.dot{width:8px;height:8px;border-radius:50%;background:#C2410C}
+h1{margin:24px 0 0;font-size:clamp(44px,9.5vw,120px);line-height:1;letter-spacing:-0.04em}
+.lead{margin:32px 0 0;max-width:640px;font-size:clamp(18px,2.2vw,22px);line-height:1.5;color:#3A3A37}
+.btns{margin-top:40px;display:flex;gap:12px;flex-wrap:wrap}
+.btn{padding:14px 26px;border-radius:999px;font-size:15px;font-weight:500;border:1px solid #121212}
+.btn.dark{background:#121212;color:#F7F7F5}
+.btn:hover{opacity:.85}
+.stats{margin-top:72px;border-top:1px solid #E2E1DC;padding-top:32px;display:flex;gap:clamp(32px,8vw,96px);flex-wrap:wrap}
+.num{font-size:clamp(40px,6vw,64px);line-height:1;letter-spacing:-0.03em}
+.lab{margin-top:10px;font-size:14px;color:#5B5B57;max-width:220px;line-height:1.45}
+section{border-top:1px solid #E2E1DC}
+.pad{padding-top:clamp(48px,8vw,96px);padding-bottom:clamp(48px,8vw,96px)}
+h2{margin:0;font-size:clamp(28px,4vw,40px);letter-spacing:-0.02em}
+.about{display:flex;flex-wrap:wrap;gap:48px 64px}
+.about>div{flex:1 1 300px;min-width:0}
+.about p{margin:20px 0 0;font-size:16px;line-height:1.7;color:#3A3A37}
+.small{font-size:13px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:#5B5B57}
+ul{list-style:none;margin:16px 0 0;padding:0}
+li{display:flex;gap:16px;align-items:baseline;padding:16px 0;border-bottom:1px solid #E2E1DC;font-size:16px}
+li b{font-size:13px;color:#C2410C;font-weight:500;min-width:24px}
+.cards{margin-top:40px;display:flex;flex-wrap:wrap;gap:20px}
+.card{flex:1 1 300px;min-width:0;background:#fff;border:1px solid #E2E1DC;border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.card:hover{border-color:#121212}
+.cover{height:180px;background:#ECEBE6;display:flex;align-items:center;justify-content:center;font-size:13px;color:#5B5B57;letter-spacing:.06em}
+.cover.logo{background-color:#fff;background-size:contain;background-repeat:no-repeat;background-position:center;border-bottom:1px solid #E2E1DC}
+.cbody{padding:24px;display:flex;flex-direction:column;gap:10px}
+.tag{font-size:13px;color:#C2410C;font-weight:500}
+.cname{font-size:22px;letter-spacing:-0.01em}
+.cdesc{font-size:15px;line-height:1.55;color:#5B5B57}
+#contact{background:#121212;color:#F7F7F5}
+#contact .wrap{padding-top:clamp(56px,9vw,112px);padding-bottom:clamp(56px,9vw,112px)}
+#contact h2{font-size:clamp(34px,5.5vw,64px);line-height:1.05;letter-spacing:-0.03em}
+#contact .about p{color:#C9C8C2;max-width:400px}
+.crow{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:22px 0;border-bottom:1px solid #3A3A37}
+.crow span:first-child{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#C9C8C2}
+.crow span:last-child{font-size:18px;font-weight:500}
+footer{background:#121212;color:#C9C8C2;border-top:1px solid #2A2A28}
+footer .wrap{padding-top:24px;padding-bottom:24px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a href="#top" class="sg" style="font-size:18px">D.M. Thông</a>
+  <div class="right">
+    <nav aria-label="Main">
+      <a href="#about" data-en="About" data-vi="Giới thiệu">About</a>
+      <a href="#projects" data-en="Projects" data-vi="Dự án">Projects</a>
+      <a href="#contact" data-en="Contact" data-vi="Liên hệ">Contact</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-l="vi">VI</button><button type="button" data-l="en">EN</button>
+    </div>
+  </div>
+</div></header>
+
+<main id="top">
+<div class="wrap" style="padding-top:clamp(56px,10vw,128px);padding-bottom:clamp(48px,8vw,96px)">
+  <div class="role"><span class="dot"></span><span>Content Writer &amp; Social Media Marketing</span></div>
+  <h1>Dương Minh Thông</h1>
+  <p class="lead" data-en="A creative Content Editor & Editorial Specialist crafting stories for high-end lifestyle brands, across every channel." data-vi="Content Editor & Editorial Specialist sáng tạo, kể những câu chuyện cho các thương hiệu lifestyle cao cấp trên mọi kênh.">A creative Content Editor &amp; Editorial Specialist crafting stories for high-end lifestyle brands, across every channel.</p>
+  <div class="btns">
+    <a class="btn dark" href="#projects" data-en="View projects" data-vi="Xem dự án">View projects</a>
+    <a class="btn" href="#contact" data-en="Get in touch" data-vi="Liên hệ">Get in touch</a>
+  </div>
+  <div class="stats">
+    <div><div class="num sg">2</div><div class="lab" data-en="years in high-end lifestyle publishing" data-vi="năm trong xuất bản lifestyle cao cấp">years in high-end lifestyle publishing</div></div>
+    <div><div class="num sg">7%</div><div class="lab" data-en="peak CTR in Meta Ads campaigns" data-vi="CTR cao nhất ở chiến dịch Meta Ads">peak CTR in Meta Ads campaigns</div></div>
+  </div>
+</div>
+
+<section id="about"><div class="wrap pad about">
+  <div>
+    <h2 data-en="About" data-vi="Giới thiệu">About</h2>
+    <p data-en="A creative Content Editor & Editorial Specialist with 2 years of experience in high-end lifestyle publishing, PR content creation, and multi-channel storytelling. Demonstrated expertise in authoring compelling feature articles, managing press releases, and crafting tailored social copy. Equipped with versatile hands-on skills in graphic design and visual layout to independently execute complete social posts. Skilled in Meta Ads performance optimization (peak 7% CTR) and client/partner relationship care." data-vi="Content Editor & Editorial Specialist sáng tạo với 2 năm kinh nghiệm trong xuất bản lifestyle cao cấp, sáng tạo nội dung PR và kể chuyện đa kênh. Có chuyên môn viết bài feature hấp dẫn, quản lý thông cáo báo chí và xây dựng nội dung mạng xã hội phù hợp từng thương hiệu. Thành thạo thiết kế đồ họa và dàn trang để tự thực hiện trọn vẹn một bài đăng. Giỏi tối ưu hiệu quả quảng cáo Meta Ads (CTR cao nhất 7%) và chăm sóc khách hàng, đối tác.">A creative Content Editor &amp; Editorial Specialist with 2 years of experience in high-end lifestyle publishing, PR content creation, and multi-channel storytelling. Demonstrated expertise in authoring compelling feature articles, managing press releases, and crafting tailored social copy. Equipped with versatile hands-on skills in graphic design and visual layout to independently execute complete social posts. Skilled in Meta Ads performance optimization (peak 7% CTR) and client/partner relationship care.</p>
+  </div>
+  <div>
+    <div class="small" data-en="Expertise" data-vi="Chuyên môn">Expertise</div>
+    <ul>
+      <li><b>01</b><span data-en="Feature articles & editorial writing" data-vi="Viết bài feature & biên tập nội dung">Feature articles &amp; editorial writing</span></li>
+      <li><b>02</b><span data-en="Press release & PR content" data-vi="Thông cáo báo chí & nội dung PR">Press release &amp; PR content</span></li>
+      <li><b>03</b><span data-en="Tailored social media copywriting" data-vi="Viết nội dung mạng xã hội theo từng thương hiệu">Tailored social media copywriting</span></li>
+      <li><b>04</b><span data-en="Graphic design & visual layout" data-vi="Thiết kế đồ họa & dàn trang">Graphic design &amp; visual layout</span></li>
+      <li><b>05</b><span data-en="Meta Ads performance optimization" data-vi="Tối ưu hiệu quả Meta Ads">Meta Ads performance optimization</span></li>
+      <li><b>06</b><span data-en="Client & partner relationship care" data-vi="Chăm sóc khách hàng & đối tác">Client &amp; partner relationship care</span></li>
+    </ul>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap pad">
+  <h2 data-en="Selected projects" data-vi="Dự án nổi bật">Selected projects</h2>
+  <div class="cards">
+    <!-- Dự án 1: Substack. Muốn thêm dự án, sao chép cả khối <a class="card">...</a> -->
+    <a class="card" href="https://minhthong21.substack.com/" target="_blank" rel="noopener noreferrer">
+      <div class="cover logo" role="img" aria-label="Random Notes By Thong cover" style="background-image:url('data:image/jpeg;base64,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')"></div>
+      <div class="cbody">
+        <div class="tag">01 · Substack</div>
+        <div class="cname sg">Random Notes By Thong</div>
+        <div class="cdesc" data-en="A personal project in editorial writing: rewriting and editing stories I watch and read." data-vi="Dự án cá nhân về editorial writing: biên tập lại những câu chuyện mình xem và đọc.">A personal project in editorial writing: rewriting and editing stories I watch and read.</div>
+      </div>
+    </a>
+    <a class="card" href="#contact">
+      <div class="cover" data-en="[COVER IMAGE]" data-vi="[ẢNH BÌA]">[COVER IMAGE]</div>
+      <div class="cbody">
+        <div class="tag">02 · <span data-en="[CATEGORY]" data-vi="[DANH MỤC]">[CATEGORY]</span></div>
+        <div class="cname sg" data-en="[PROJECT NAME]" data-vi="[TÊN DỰ ÁN]">[PROJECT NAME]</div>
+        <div class="cdesc" data-en="[One-line summary of the project, your role and the result.]" data-vi="[Tóm tắt một dòng về dự án, vai trò của bạn và kết quả.]">[One-line summary of the project, your role and the result.]</div>
+      </div>
+    </a>
+    <a class="card" href="#contact">
+      <div class="cover" data-en="[COVER IMAGE]" data-vi="[ẢNH BÌA]">[COVER IMAGE]</div>
+      <div class="cbody">
+        <div class="tag">03 · <span data-en="[CATEGORY]" data-vi="[DANH MỤC]">[CATEGORY]</span></div>
+        <div class="cname sg" data-en="[PROJECT NAME]" data-vi="[TÊN DỰ ÁN]">[PROJECT NAME]</div>
+        <div class="cdesc" data-en="[One-line summary of the project, your role and the result.]" data-vi="[Tóm tắt một dòng về dự án, vai trò của bạn và kết quả.]">[One-line summary of the project, your role and the result.]</div>
+      </div>
+    </a>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap about">
+  <div>
+    <h2 data-en="Let’s work together." data-vi="Cùng làm việc nhé.">Let’s work together.</h2>
+    <p data-en="Open to content, PR and social media collaborations." data-vi="Sẵn sàng hợp tác về nội dung, PR và mạng xã hội.">Open to content, PR and social media collaborations.</p>
+  </div>
+  <div>
+    <!-- TODO: thay href và chữ hiển thị bằng thông tin thật của bạn -->
+    <a class="crow" href="mailto:your@email.com"><span>Email</span><span>your@email.com</span></a>
+    <a class="crow" href="tel:+84000000000"><span data-en="Phone" data-vi="Điện thoại">Phone</span><span>+84 000 000 000</span></a>
+    <a class="crow" href="https://minhthong21.substack.com/" target="_blank" rel="noopener noreferrer"><span>Substack</span><span>minhthong21.substack.com</span></a>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <span>© 2026 Dương Minh Thông</span>
+  <a href="#top" data-en="Back to top" data-vi="Lên đầu trang">Back to top</a>
+</div></footer>
+
+<script>
+(function(){
+  var KEY='portfolio-lang', lang='en';
+  try{ if(localStorage.getItem(KEY)==='vi') lang='vi'; }catch(e){}
+  function apply(l){
+    lang=l;
+    try{ localStorage.setItem(KEY,l); }catch(e){}
+    document.documentElement.lang=l;
+    document.querySelectorAll('[data-en]').forEach(function(el){ el.textContent=el.getAttribute('data-'+l); });
+    document.querySelectorAll('[data-l]').forEach(function(b){
+      var on=b.getAttribute('data-l')===l;
+      b.classList.toggle('on',on); b.setAttribute('aria-pressed',on);
+    });
+  }
+  document.querySelectorAll('[data-l]').forEach(function(b){
+    b.addEventListener('click',function(){ apply(b.getAttribute('data-l')); });
+  });
+  apply(lang);
+})();
+</script>
+</body>
+</html>
